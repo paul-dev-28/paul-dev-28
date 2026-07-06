@@ -1,71 +1,62 @@
-# Hi there, I am Soumyadeep Paul.
+# Hi, I'm Soumyadeep Paul 👋
 
-### Education :
-B.Tech in Mechanical Engineering, National Institute of Technology Durgapur. 
+🎓 B.Tech in Mechanical Engineering @ National Institute of Technology Durgapur
 
-
- Interested in Software Development, Machine Learning, and building intelligent systems for engineering applications.
+I'm passionate about building scalable software systems, Full-Stack applications, and machine learning solutions. I enjoy solving algorithmic problems, designing efficient systems, and applying AI to real-world engineering challenges.
 
 ---
 
-## Tech Stack :
+## 🚀 Tech Stack
 
-### Languages -
-C++, Java, Python, HTML, CSS, Javascript
+### 💻 Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Machine Learning and Deep Learning -
-Machine Learning with NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn,
-RandomForest, Logistic Regression, XGBoost, GridsearchCV, RandomizedSearchCV, PyTorch, CNN, Computer Vision.
+### 🌐 Web Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
+### 🤖 Machine Learning & AI
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-## Projects :
-
-### Diabetes Prediction System -
-Developed a ML model to predict diabetes risk using PIMA Indians healthcare data. Includes preprocessing, feature analysis, model training, and evaluation using ROC-AUC.
-
-### ML Model Comparison Pipeline -
-Pipeline comparing models such as Logistic Regression, Random Forest, and SVM using evaluation metrics like accuracy, ROC-AUC, and cross-validation.
-
-### Multi-Risk Disease Prediction System -
-Full-stack application integrating multiple ML models to predict various health risks using React, Node.js, and Python ML models.
-
-### Predictive Maintenance Model for Machine Failure Detection -
-Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
-• Built an ML pipeline to predict industrial machine failures using sensor telemetry from the AI4I dataset.
-• Applied feature engineering, class imbalance handling, and hyperparameter tuning with stratified cross-validation.
-• Achieved high ROC-AUC performance and used SHAP to interpret the most influential failure indicators.
-
-### Land Use & Land Cover Segmentation using Deep Learning (In Progress) -
-Python, PyTorch, Computer Vision
-	•	Developed a deep learning pipeline for semantic segmentation of satellite imagery using the DeepGlobe dataset to classify
- land cover types such as urban, agriculture, forest, and water.
-	•	Implemented and compared multiple architectures including U-Net, Attention U-Net, DeepLabV3+, FPN, and PAN-MobileNet
- for pixel-level classification.
-	•	Evaluated models using IoU, Dice Score, and Pixel Accuracy, with DeepLabV3+ achieving the best performance.
-	•	Performed model interpretability and error analysis using Grad-CAM, confusion matrices, and feature map visualizations.
+### 🛠 Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Currently Learning :
+## 📌 Featured Projects
 
-- Advanced Machine Learning.
-- Backend Architecture.
-- ML Model Deployment.
-- System Design.
+### 🛒 StoreMax
+A full-stack inventory and sales management platform built with React, Node.js, Express.js, and MongoDB featuring JWT authentication, owner-based data isolation, analytics dashboards, and PDF invoice generation.
 
----
+### 🛰️ Land Cover Segmentation
+Deep learning pipeline for semantic segmentation of satellite imagery using U-Net, DeepLabV3+, FPN, PAN, and Attention U-Net.
 
-## Areas of Interest :
-
-- Software Development.
-- Deep Learning.  
-- Full Stack Development.  
-- Engineering Systems.  
-- Computational Engineering.
+### ⚙️ Predictive Machine Failure Detection
+Machine learning pipeline for industrial failure prediction using ensemble models, feature engineering, and SHAP explainability.
 
 ---
 
-## Connect With Me :
+## 📈 Currently Learning
+
+- Distributed Systems
+- Backend Architecture
+- System Design
+- Advanced Data Structures & Algorithms
+- Scalable Backend Development
+
+---
+
+## 📫 Connect with Me
 
 - LinkedIn: https://www.linkedin.com/in/soumyadeep-paul-705096324
+- GitHub: https://github.com/paul-dev-28
