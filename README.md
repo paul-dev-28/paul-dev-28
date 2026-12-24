@@ -13,17 +13,6 @@ Building reliable backend systems, interactive web apps, and machine learning pi
 
 ---
 
-## 🧠 Engineering Snapshot
-
-| Focus Area | What I Care About |
-| :--- | :--- |
-| **Backend & Systems** | ACID transactions, idempotency, Redis caching, deterministic locking, and stress-tested concurrency |
-| **Full-Stack Web** | Clean React/Tailwind UIs, REST & WebSocket APIs, auth flows, and role/tenant isolation |
-| **Applied ML & AI** | Semantic segmentation, tabular & ensemble modeling with SHAP, and low-latency voice agents |
-| **Problem Solving** | Algorithms, data structures, and writing clean, fast code across C++ and Python |
-
----
-
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
